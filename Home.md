@@ -38,8 +38,9 @@ Now just reload your plugin by running
 It currently uses java's default logger so you might see a warning about it. Just Ignore it.
 
 Now you're all set up! Enjoy using Invites Rewards Plugin. Join [my discord server](https://discord.notnawfas.qzz.io) to report any bugs or any help.
-_ _
-_ _
-_ _
+
+
+
+
 © Copyright 2026 NotNawfas. All rights reserved.
 **Redistribution** is strictly prohibted.
