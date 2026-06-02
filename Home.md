@@ -1,3 +1,4 @@
+# UNDER MAINTENANCE!!! (this wiki is for v2.0.0)
 # InvitesRewards — Wiki
 
 Welcome to the **InvitesRewards** plugin wiki. This plugin links Discord invite tracking to in-game Minecraft rewards — when someone joins your Discord server via an invite, the inviter receives a reward code via DM, which they can redeem in-game for items, economy, or any console command.
